@@ -18,7 +18,8 @@ flowchart LR
     D -.-> G
 ```
 
-```flowchart TD
+```mermaid
+flowchart TD
 
     A([Start])
 
