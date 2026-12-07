@@ -38,3 +38,28 @@ flowchart TD
     A --> B --> C --> D --> E --> F --> G
 
 ```
+
+
+```mermaid
+
+flowchart TD
+    A([Start]) --> B[Destination Manager]
+    B --> C[Select Employee and Enter Transfer Details]
+    C --> D[Submit Transfer Request]
+    D --> E[OD Team Review]
+    E --> F[Coordinate with Old and New Departments]
+    F --> G[Review and Modify Transfer Details]
+    G --> H{Different Big Projects?}
+    H -->|Yes| I[Big Project Manager Approval]
+    H -->|No| J[Final OD Approval]
+    I --> K{Approved?}
+    K -->|No| R[Return / Reject Request]
+    K -->|Yes| J
+    J --> L{Final Approval?}
+    L -->|No| R
+    L -->|Yes| M[Update Employee Information in Oracle HCM]
+    M --> N[Send Completion Notifications]
+    N --> O([End])
+    R --> P[Notify Relevant Stakeholders]
+    P --> O
+```
